@@ -1,4 +1,4 @@
-<h1 align="center">Hi , I'm Hamida Chahrazed</h1>
+<h1 align="center">Hi , I'm Chahrazed</h1>
 <h3 align="center">Building clean, scalable, and impactful software.</h3>
 
 - 📫 How to reach me **hamidachahrazed5@gmail.com**
